@@ -1,0 +1,134 @@
+/* === CUSTOM STYLING FOR A CLEAN, OFFICIAL FEEL === */
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    background-color: whitesmoke;
+    color: black;
+}
+
+/* Top Navigation / Header */
+.nav {
+  background: radial-gradient(circle at center, #058554, #003425);
+  color: white;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav img {
+    width: 6rem;
+    height: auto;
+    background-color: white;
+    border-radius: 5rem;
+    padding: 0.2rem;
+}
+
+.nav h1 {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 3rem;
+    margin: 0;
+    text-align: center;
+}
+
+/* Sections */
+.section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    background-color: white;
+    margin: 30px auto;
+    max-width: 1200px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.section:nth-child(even) {
+    flex-direction: row-reverse;
+    background-color: white;
+}
+
+.section img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 8px;
+}
+
+.section .text {
+    flex: 1;
+    padding: 20px 30px;
+}
+
+.section h3 {
+    color: #058554;
+    margin-bottom: 12px;
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 2.5rem;
+}
+
+.section h4 {
+    margin-top: 25px;
+    color: #058554;
+    font-weight: bold;
+}
+
+.section p,
+.section ul {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Call to Action Button */
+.adamson-btn-primary {
+    background-color: #058554;
+    color: white;
+    padding: 12px 28px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.adamson-btn-primary:hover {
+    background-color: #003425;
+    transform: translateY(-2px);
+}
+
+.cta {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    background: radial-gradient(circle at center, #058554, #003425);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section img {
+        max-width: 100%;
+    }
+
+    .section .text {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Uniosun Ride - Login</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- W3CSS + your styles -->
+    <link rel="stylesheet" href="style/w3css.css" />
+    <link rel="stylesheet" href="./style/login.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container login-container">
+      <div class="content animate">
+        <!-- TOP SECTION -->
+        <div class="topcontainer login-form-title">
+          <div class="imgcontainer">
+            <img
+              src="./images/uniosun-logo.png"
+              alt="Uniosun Ride Logo"
+              class="avatar"
+            />
+          </div>
+          <div class="titlecontainer">
+            <h2>Welcome to Uniosun Campus Ride-Sharing</h2>
+          </div>
+        </div>
+
+        <!-- FORM SECTION -->
+        <div class="mcontainer login-mcontainer">
+          <form id="loginForm">
+            <div class="form-title">
+              <span class="f-title">Login to Continue</span>
+              <hr />
+            </div>
+
+            <!-- EMAIL -->
+            <div class="row-container">
+              <div class="half-container">
+                <label>Email</label>
+                <input class="w3-input w3-border" id="email" required />
+              </div>
+            </div>
+
+            <!-- PASSWORD -->
+            <div class="row-container">
+              <div class="half-container">
+                <label>Password</label>
+                <input
+                  type="password"
+                  class="w3-input w3-border"
+                  id="password"
+                  required
+                />
+              </div>
+            </div>
+
+            <p class="error-message"></p>
+
+            <!-- BUTTONS -->
+            <div class="login-register-prompt">
+              <button class="w3-button w3-green" type="submit">Login</button>
+            </div>
+
+            <div class="login-register-prompt">
+              <p>
+                Don't have an account?
+              </p>
+              <div>
+                <button
+                  type="button"
+                  id="registerBtn"
+                  class="w3-button w3-light-grey"
+                >
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>

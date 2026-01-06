@@ -1,0 +1,137 @@
+/* =========================================================
+   GLOBAL STYLES
+========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background: linear-gradient(90deg, #058554, #003425) !important;
+  min-height: 100vh;
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+nav,
+.w3-bar {
+  background-color: black !important;
+  color: #fff !important;
+  padding: 0.6rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.w3-bar-item {
+  color: #fff !important;
+}
+
+.w3-bar-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 0.7rem;
+}
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+.w3-container {
+  margin-top: 3rem;
+}
+
+/* =========================================================
+   ADMIN CARD
+========================================================= */
+.w3-card {
+  border-radius: 14px;
+  padding: 28px !important;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15) !important;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Card Title */
+.w3-card h3 {
+  color: #003425;
+  font-weight: bolder;
+  border-bottom: 2px solid #058554;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+}
+
+/* =========================================================
+   STATS BOX
+========================================================= */
+#stats {
+  margin-top: 15px;
+  padding: 18px;
+  background: #f7fdf9;
+  border: 1px solid #d0eadf;
+  border-radius: 12px;
+  color: #003425;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* You can style individual stats when you add them */
+#stats .stat-item {
+  padding: 10px;
+  border-left: 4px solid #058554;
+  margin-bottom: 12px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+@media (max-width: 600px) {
+  .w3-card {
+    padding: 20px !important;
+  }
+
+  .w3-bar {
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1rem;
+  }
+
+  #stats {
+    font-size: 1rem;
+  }
+}
+
+
+/* DRIVER MANAGEMENT TABLE */
+#driverTable {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#driverTable th {
+  background: #058554 !important;
+  color: white;
+}
+
+#driverTable tr:hover {
+  background: #e8f5f0;
+  cursor: pointer;
+}
+
+#driverTable td, #driverTable th {
+  padding: 12px !important;
+}
+

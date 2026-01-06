@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus Ride-Sharing Platform</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto" />
+  <style>
+    body {
+      font-family: "Roboto", sans-serif;
+      background: #f7f7f7;
+    }
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .hero {
+      background: linear-gradient(rgba(0, 72, 152, 0.8), rgba(0, 126, 255, 0.8)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') center/cover;
+      color: white;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .grid-panel {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .map-container {
+      min-height: 320px;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .feature-card {
+      padding: 1rem;
+    }
+    .status-badge {
+      display: inline-block;
+      padding: 0.2rem 0.8rem;
+      border-radius: 12px;
+      background: #28a745;
+      color: white;
+      font-size: 0.8rem;
+    }
+    .notification-list li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    .badge {
+      background: #2196f3;
+      color: white;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 1rem;
+    }
+    .message-panel textarea {
+      resize: vertical;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="w3-bar w3-white w3-card navbar">
+    <a class="w3-bar-item w3-button w3-wide">CampusRide</a>
+    <div class="w3-right">
+      <a class="w3-bar-item w3-button" href="#features">Features</a>
+      <a class="w3-bar-item w3-button" href="#dashboards">Dashboards</a>
+      <a class="w3-bar-item w3-button" href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <header class="hero">
+    <h1 class="w3-jumbo">Campus Ride-Sharing & Tracking</h1>
+    <p class="w3-large">Reduce congestion, optimize shuttle usage, and empower students and staff with smart ride management.</p>
+    <p>
+      <span class="w3-button w3-white w3-round-large w3-padding-large">Get Started</span>
+      <span class="w3-button w3-black w3-round-large w3-padding-large">Explore Routes</span>
+    </p>
+  </header>
+
+  <div class="w3-container w3-padding-48" id="features">
+    <div class="w3-row">
+      <div class="w3-col m6 l6 w3-padding">
+        <h2>Registration & Access Control</h2>
+        <form class="w3-container w3-card w3-padding">
+          <div class="w3-section">
+            <label>Full Name</label>
+            <input class="w3-input w3-border" type="text" placeholder="First Last" />
+          </div>
+          <div class="w3-section">
+            <label>Email</label>
+            <input class="w3-input w3-border" type="email" placeholder="you@campus.edu" />
+          </div>
+          <div class="w3-section">
+            <label>Role</label>
+            <select class="w3-select w3-border" name="role">
+              <option value="" disabled selected>Select role</option>
+              <option value="student">Student</option>
+              <option value="driver">Driver</option>
+              <option value="admin">Administrator</option>
+            </select>
+          </div>
+          <div class="w3-section">
+            <label>Password</label>
+            <input class="w3-input w3-border" type="password" />
+          </div>
+          <button class="w3-button w3-blue w3-round">Register</button>
+        </form>
+      </div>
+      <div class="w3-col m6 l6 w3-padding">
+        <h2>Login & Role Switching</h2>
+        <form class="w3-container w3-card w3-padding">
+          <div class="w3-section">
+            <label>Email or ID</label>
+            <input class="w3-input w3-border" type="text" />
+          </div>
+          <div class="w3-section">
+            <label>Password</label>
+            <input class="w3-input w3-border" type="password" />
+          </div>
+          <div class="w3-section">
+            <label>Sign in as</label>
+            <select class="w3-select w3-border">
+              <option value="" disabled selected>Choose access</option>
+              <option value="student">Student</option>
+              <option value="driver">Driver</option>
+              <option value="admin">Administrator</option>
+            </select>
+          </div>
+          <button class="w3-button w3-black w3-round">Login</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="w3-container w3-padding-48">
+    <h2>Real-time Tracking & Route Planning</h2>
+    <div class="grid-panel">
+      <div class="w3-card map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12652.402907281064!2d-122.084!3d37.422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1697800000000!5m2!1sen!2sus" title="Real-time shuttle map"></iframe>
+      </div>
+      <div class="w3-card w3-padding feature-card">
+        <p><strong>Live Shuttle Locations</strong></p>
+        <p>Green icons mark buses currently in transit, updating dynamically every 5 seconds.</p>
+        <p class="status-badge">Tracking Active</p>
+        <hr />
+        <p><strong>ETA Forecast</strong></p>
+        <p>ETA to selected stop: <span class="badge">4 min</span></p>
+        <p>Traffic-adjusted route prediction based on current speed and density.</p>
+        <hr />
+        <p><strong>Fare Estimator</strong></p>
+        <p>Pickup → Drop-off: $1.75</p>
+        <p>Distance: 2.3 miles · Duration: 12 min</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="w3-container w3-padding" id="dashboards">
+    <h2>Dashboards & Communication</h2>
+    <div class="grid-panel">
+      <div class="w3-card w3-padding feature-card">
+        <h3>Admin Dashboard</h3>
+        <ul class="w3-ul">
+          <li>Route management and live schedule adjustments</li>
+          <li>Bus assignments with driver availability view</li>
+          <li>Usage analytics + CSV export per week/month</li>
+          <li>Complaint inbox & resolution tracker</li>
+        </ul>
+        <button class="w3-button w3-border w3-round">Export Reports</button>
+      </div>
+      <div class="w3-card w3-padding feature-card">
+        <h3>Driver Dashboard</h3>
+        <div class="w3-light-grey w3-round-xlarge">
+          <div class="w3-container w3-blue w3-round-xlarge" style="width:65%">65% Route Progress</div>
+        </div>
+        <p>Upcoming stops: Library → Science Quad → Dining Hall</p>
+        <p>Emergency alert: <span class="badge">Active</span></p>
+        <p>RFID boarding check: <strong>Enabled</strong></p>
+        <p>Two-way messaging with students and dispatch</p>
+      </div>
+      <div class="w3-card w3-padding feature-card">
+        <h3>Student Experience</h3>
+        <p>Trip History</p>
+        <ul class="w3-ul">
+          <li>Oct 11 · 4:15 PM · Engineering Loop</li>
+          <li>Oct 9 · 9:30 AM · North Shuttle</li>
+          <li>Oct 5 · 6:45 PM · Stadium Express</li>
+        </ul>
+        <p>Boarding attendance with RFID/check-in badge capture</p>
+        <p>Push alerts:</p>
+        <ul class="notification-list">
+          <li>Nearby bus arriving in 3 min (Stop: Student Union)</li>
+          <li>Delay on North Loop · 7 min hold</li>
+          <li>New message from driver: “Please wait in shelter.”</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="w3-container w3-padding">
+    <h2>Communication & Support</h2>
+    <div class="grid-panel">
+      <div class="w3-card w3-padding feature-card message-panel">
+        <h3>Two-way Messaging</h3>
+        <p>Chat directly with bus drivers for pickups, delays, or safety requests.</p>
+        <textarea class="w3-input w3-border" rows="4" placeholder="Write a message..."></textarea>
+        <button class="w3-button w3-blue w3-round">Send</button>
+      </div>
+      <div class="w3-card w3-padding feature-card">
+        <h3>Complaint & Resolution</h3>
+        <p>Report incidents, maintenance issues, or service feedback.</p>
+        <form class="w3-container">
+          <label>Issue Type</label>
+          <select class="w3-select w3-border">
+            <option value="" disabled selected>Select</option>
+            <option value="delay">Delay</option>
+            <option value="safety">Safety</option>
+            <option value="comfort">Comfort</option>
+          </select>
+          <label>Details</label>
+          <textarea class="w3-input w3-border" rows="3"></textarea>
+          <button class="w3-button w3-black w3-round w3-margin-top">Submit</button>
+        </form>
+        <p class="w3-small w3-margin-top">Admin response time: <strong>under 30 min</strong></p>
+      </div>
+      <div class="w3-card w3-padding feature-card">
+        <h3>Multi-platform Access</h3>
+        <p>Fully responsive design for browsers, tablets, and mobile.</p>
+        <p>Progressive Web App ready with push notifications.</p>
+        <p>Secure authentication + role-based menus.</p>
+        <p>Data export: Excel, CSV, PDF.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="w3-container w3-dark-grey w3-padding-32" id="contact">
+    <div class="w3-row">
+      <div class="w3-col m6 l6">
+        <h3>Contact & Support</h3>
+        <p>support@campusrideshare.edu · +1 (555) 123-4567</p>
+        <p>Campus Mobility Services · 24/7 monitoring desk</p>
+      </div>
+      <div class="w3-col m6 l6">
+        <h3>Quick Links</h3>
+        <p><a href="#features" class="w3-text-white">Platform Features</a></p>
+        <p><a href="#dashboards" class="w3-text-white">Dashboards</a></p>
+        <p><a href="#" class="w3-text-white">Driver App</a></p>
+      </div>
+    </div>
+  </footer>
+<script src="imagine.js"></script>
+</body>
+</html>

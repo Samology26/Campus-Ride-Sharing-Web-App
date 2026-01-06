@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Uniosun Ride - Driver</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style/w3css.css">
+  <link rel="stylesheet" href="./style/driver.css">
+</head>
+<body>
+ <nav>
+    <div>
+    <span>Uniosun Campus Ride-Sharing</span>
+    </div>
+    <div>
+      <a href="login.html" class="w3-bar-item w3-button w3-right">Logout</a>
+    <a href="profile.html" class="w3-bar-item w3-button w3-right">Profile</a>
+        </div>
+  </nav>
+
+  <div class="w3-container w3-padding-32">
+    <div class="w3-card w3-padding">
+      <h3>Driver Dashboard</h3>
+      <p>Availability: <label class="switch"><input id="availability" type="checkbox"><span class="slider round"></span></label></p>
+      <div id="requests" class="w3-margin-top">
+        <h4>Incoming Requests (mock)</h4>
+        <ul id="reqList" class="w3-ul"></ul>
+      </div>
+      <div class="w3-margin-top">
+        <h4>Earnings (mock)</h4>
+        <p id="earnings">₦0</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="driver.js"></script>
+</body>
+</html>

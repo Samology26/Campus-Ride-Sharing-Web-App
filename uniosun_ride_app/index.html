@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Uniosun Ride - Passenger Dashboard</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="shortcut icon" href="./images/logo.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./style/w3css.css">
+  <link rel="stylesheet" href="./style/index.css">
+  <!-- Google Maps Script -->
+<script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE&callback=initMap" async defer></script>
+</head>
+<body class="w3-light-gray">
+  <nav>
+    <div>
+    <span>Uniosun Campus Ride-Sharing</span>
+    </div>
+    <div>
+      <a href="login.html" class="w3-bar-item w3-button w3-right">Logout</a>
+    <a href="profile.html" class="w3-bar-item w3-button w3-right">Profile</a>
+        </div>
+  </nav>
+
+  <div class="w3-container w3-padding-32">
+    <div class="w3-row">
+      <div class="w3-col m7">
+        <div class="w3-card w3-padding">
+          <h3>Request a Ride</h3>
+          <form id="rideForm" class="w3-margin-top">
+            <label>Pickup</label>
+            <input class="w3-input w3-border" id="pickup" placeholder="e.g. Main Gate" required>
+            <label>Drop-off</label>
+            <input class="w3-input w3-border" id="dropoff" placeholder="e.g. Faculty Block" required>
+            <label>Multiple stops (optional)</label>
+            <input class="w3-input w3-border" id="stops" placeholder="Comma-separated addresses">
+            <p></p>
+            <button class="w3-button w3-green" type="submit">Estimate & Request</button>
+          </form>
+          <div id="estimate" class="w3-margin-top"></div>
+        </div>
+      </div>
+      <div class="w3-col m5">
+        <div class="w3-card w3-padding">
+          <h4>Live Map (placeholder)</h4>
+          <div id="map" class="map-placeholder">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d12652.402907281064!2d-122.084!3d37.422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1697800000000!5m2!1sen!2sus" title="Real-time shuttle map"></iframe>  
+          </div>
+          <p class="w3-small w3-text-gray">Driver tracking & route visualization will appear here.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="w3-card w3-margin-top w3-padding">
+      <h4>Recent Rides</h4>
+      <ul id="rideHistory" class="w3-ul"></ul>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

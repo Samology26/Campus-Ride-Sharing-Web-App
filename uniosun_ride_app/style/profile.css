@@ -1,0 +1,154 @@
+/* =========================================================
+   GLOBAL STYLES
+========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background: linear-gradient(90deg, #058554, #003425) !important;
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+nav {
+  background-color: black;
+  color: #fff !important;
+  padding: 0.5rem 2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  height: auto;
+}
+
+span a {
+  color: rgb(255, 255, 255) !important;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: cneter;
+}
+
+span a:hover {
+background-color: #ffffff60 !important;
+border-radius: 1rem;
+padding: 0.2rem;
+
+}
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+.w3-container {
+  max-width: auto;
+  margin: 3rem auto;
+}
+
+/* =========================================================
+   PROFILE CARD
+========================================================= */
+.w3-card {
+  border-radius: 12px;
+  padding: 25px !important;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1) !important;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Card title */
+.w3-card h1 {
+  color: #003425;
+  font-weight: bolder;
+  border-bottom: 2px solid #058554;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* Subtitles */
+.w3-card h4 {
+  color: black;
+  font-weight: bold;
+  font-size: 1.7rem;
+  margin-top: 25px;
+  border-bottom: 2px solid #058554;
+  padding-left: 8px;
+}
+
+/* =========================================================
+   PROFILE INFO SECTION
+========================================================= */
+#profileInfo {
+  margin-top: 10px;
+  padding: 15px;
+  background: #f7fdf9;
+  border: 1px solid #d0eadf;
+  border-radius: 10px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: #003425;
+}
+
+/* =========================================================
+   RIDE HISTORY LIST
+========================================================= */
+#history {
+  margin-top: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#history li {
+  padding: 14px 12px;
+  background-color: #ffffff;
+  border-left: 5px solid #058554;
+  transition: 0.2s ease-in-out;
+  color: #003425;
+}
+
+#history li:nth-child(even) {
+  background-color: #f6faf8;
+}
+
+#history li:hover {
+  background-color: #e4f7ee;
+  cursor: pointer;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+@media (max-width: 600px) {
+  .w3-card {
+    padding: 18px !important;
+  }
+
+  nav.w3-bar {
+    font-size: 1rem;
+  }
+
+  #profileInfo {
+    font-size: 1rem;
+  }
+
+  #history li {
+    font-size: 0.95rem;
+  }
+}

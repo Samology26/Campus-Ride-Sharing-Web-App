@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Uniosun Ride - Admin</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./style/w3css.css">
+  <link rel="stylesheet" href="./style/admin.css">
+</head>
+<body>
+  <div class="w3-bar w3-green w3-card">
+    <a href="index.html" class="w3-bar-item w3-button">Uniosun Ride</a>
+    <a href="admin.html" class="w3-bar-item w3-button w3-right">Admin</a>
+  </div>
+  <div class="w3-container w3-padding-32">
+    <div class="w3-card w3-padding">
+      <h3>Admin Dashboard</h3>
+      <p>Simple admin tools (mock): user counts, ride counts, and basic reports.</p>
+      <div id="stats"></div>
+    </div>
+    <h4>Register New Driver</h4>
+
+<form id="driverForm">
+  <label>Email</label>
+  <input class="w3-input w3-border" id="driverEmail" required>
+
+  <label>Password</label>
+  <input type="password" class="w3-input w3-border" id="driverPassword" required>
+
+  <button class="w3-button w3-green w3-margin-top" type="submit">Create Driver</button>
+</form>
+
+<p id="driverMsg" class="w3-text-green"></p>
+  </div>
+  <div>
+    <h4 class="w3-margin-top">Driver Management</h4>
+
+<table class="w3-table-all w3-hoverable" id="driverTable">
+  <thead>
+    <tr class="w3-green">
+      <th>Email</th>
+      <th>Role</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="driverList"></tbody>
+</table>
+
+<p class="w3-margin-top"><b>Total Drivers:</b> <span id="driverCount">0</span></p>
+
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>
